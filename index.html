@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merry Christmas, Alizah</title>
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<meta name="description" content="Open me.">
+<meta property="og:title" content="Merry Christmas, Alizah">
+<meta property="og:description" content="Open me.">
+<meta name="theme-color" content="#072a20">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 30'%3E%3Cpath d='M16 29C6 21 1 15 1 9A8 8 0 0 1 16 6A8 8 0 0 1 31 9C31 15 26 21 16 29Z' fill='%23cf2233'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@0;1&family=Pinyon+Script&display=swap">
+<style>
+:root{color-scheme:light;--fir:#0c3a2b;--night:#072a20;--red:#a3142a;--candy:#cf2233;--snow:#f6faf8;--ink:#12291f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:var(--ink);font:400 18px/1.65 "Libre Caslon Text",Georgia,serif;overflow-x:clip}
+h1,h2,.big{font-family:"Libre Caslon Display","Libre Caslon Text",Georgia,serif;font-weight:400;margin:0;text-wrap:balance}
+h1{font-size:clamp(29px,8vw,50px);line-height:1.2}
+.by{font-size:20px;font-style:italic;margin-top:12px}
+h2,.big{font-size:clamp(31px,8vw,50px);line-height:1.18}
+.script{font-family:"Pinyon Script","Snell Roundhand",cursive;font-weight:400;line-height:1.1;margin:0}
+p{margin:0;text-wrap:pretty}
+img,svg{display:block}
+section,header,footer{position:relative;padding:84px max(6vw,24px)}
+.in{position:relative;z-index:2;max-width:980px;margin:0 auto}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+
+/* candy stripe ribbon between sections */
+.stripe{position:relative;height:16px;overflow:hidden;z-index:2}
+.stripe::before{content:"";position:absolute;inset:0 0 0 -57px;background:repeating-linear-gradient(135deg,#fff 0 10px,var(--candy) 10px 20px,#fff 20px 24px,#e8707c 24px 28px,#fff 28px 40px);background-size:56.57px 56.57px;animation:slide 2.6s linear infinite}
+@keyframes slide{to{transform:translateX(56.57px)}}
+
+header{background:linear-gradient(#072a20,#12513b);color:#fff;text-align:center;padding-top:0;padding-bottom:0;overflow:hidden}
+.garland{position:absolute;top:-6px;left:50%;width:max(100%,620px);transform:translateX(-50%)}
+.hang{transform-box:fill-box;transform-origin:50% 0;animation:sway 3.6s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.glow{animation:glow 1.9s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.35}to{opacity:1}}
+.heart{width:min(58vw,250px);margin:0 auto;padding-top:104px;overflow:visible}
+.heart svg{width:100%;height:auto;overflow:visible}
+.cl{transform-origin:150px 236px;animation:cl 1.5s cubic-bezier(.3,1.3,.5,1) both}
+.cr{transform-origin:150px 236px;animation:cr 1.5s cubic-bezier(.3,1.3,.5,1) both}
+@keyframes cl{from{transform:translate(-260px,40px) rotate(-120deg)}}
+@keyframes cr{from{transform:translate(260px,40px) rotate(120deg)}}
+.bow{transform-origin:150px 232px;animation:pop .7s 1.1s cubic-bezier(.3,1.8,.5,1) both}
+@keyframes pop{from{transform:scale(0)}}
+header h1{margin-top:20px}
+.scene{position:relative;left:50%;width:max(100vw,680px);transform:translateX(-50%);margin-top:34px}
+.scene svg{width:100%;height:auto;overflow:visible}
+.puff{animation:puff 5s linear infinite;transform-box:fill-box;transform-origin:50% 50%}
+@keyframes puff{from{transform:translate(0,0) scale(.5);opacity:.75}to{transform:translate(26px,-66px) scale(1.7);opacity:0}}
+
+
+.gift{background:var(--snow);text-align:center;padding-top:40px}
+.toon{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;border-radius:16px;box-shadow:0 12px 30px #0c3a2b3d;background:#a3142a}
+.gift .big{max-width:17em;margin:40px auto 0;font-size:clamp(28px,7.4vw,44px)}
+
+.count{background:var(--red);color:#fff;text-align:center;padding-block:130px;overflow:hidden}
+.count .big{font-size:clamp(37px,10vw,66px);max-width:13em;margin:0 auto}
+#hearts{position:absolute;inset:0}
+#hearts svg{position:absolute;animation:beat 2.4s ease-in-out infinite alternate}
+@keyframes beat{from{transform:scale(.72) rotate(-8deg)}to{transform:scale(1.12) rotate(8deg)}}
+
+.love{background:var(--fir);color:#fff}
+.love .in{display:grid;gap:76px}
+.pair{display:grid;gap:30px}
+.pair .big{text-align:center}
+.card{position:relative;justify-self:center;width:min(100%,440px);background:#fff;padding:12px;box-shadow:0 14px 30px #0006;transform-origin:50% -30px;animation:hang 5s ease-in-out infinite alternate}
+.card img{width:100%;height:auto}
+.card::before{content:"";position:absolute;left:50%;top:-22px;width:18px;height:44px;margin-left:-9px;border-radius:3px;background:repeating-linear-gradient(135deg,#fff 0 6px,var(--candy) 6px 12px);box-shadow:0 2px 4px #0005}
+.pair:nth-child(2) .card{animation-delay:-2.5s}
+@keyframes hang{from{transform:rotate(-1.8deg)}to{transform:rotate(1.8deg)}}
+
+.menu{background:var(--snow);text-align:center}
+.menu h2{max-width:15em;margin:0 auto}
+.frame{position:relative;max-width:560px;margin:46px auto 0;padding:15px;overflow:hidden;border-radius:16px;box-shadow:0 10px 26px #0c3a2b2e}
+.frame::before{content:"";position:absolute;inset:0 0 0 -57px;background:repeating-linear-gradient(135deg,#fff 0 10px,var(--candy) 10px 20px,#fff 20px 24px,#e8707c 24px 28px,#fff 28px 40px);background-size:56.57px 56.57px;animation:slide 2.6s linear infinite}
+.frame ul{position:relative;list-style:none;margin:0;padding:40px 16px 44px;background:#fff;border-radius:6px}
+.frame li{font:400 clamp(25px,6.9vw,34px)/1.25 "Libre Caslon Display",Georgia,serif;text-wrap:balance}
+.frame li+li{margin-top:22px;padding-top:22px;position:relative}
+.frame li+li::before{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--candy)}
+.holly{width:84px;margin:0 auto 22px}
+s{text-decoration:none;position:relative;color:#7c8a84;white-space:nowrap}
+s::after{content:"";position:absolute;left:-5%;right:-5%;top:52%;height:3px;border-radius:3px;background:var(--candy);transform:rotate(-5deg)}
+
+.chef{background:var(--fir);color:#fff}
+.chef .in{display:grid;gap:34px;align-items:center;text-align:center}
+.bauble{justify-self:center;position:relative;width:min(72vw,290px);margin-top:-84px;padding-top:128px;transform-origin:50% 0;animation:swing 4.4s ease-in-out infinite alternate}
+@keyframes swing{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.bauble::before{content:"";position:absolute;top:0;left:50%;width:4px;height:112px;margin-left:-2px;background:#fff}
+.bauble::after{content:"";position:absolute;top:106px;left:50%;width:46px;height:28px;margin-left:-23px;border-radius:6px 6px 0 0;background:linear-gradient(90deg,#e9eeec,#fff 40%,#a9bab3)}
+.bauble img{width:100%;height:auto;border-radius:50%;border:9px solid var(--candy);box-shadow:0 14px 28px #0006}
+.chef p{font-size:20px;max-width:24em;margin:0 auto}
+
+.when{background:var(--red);color:#fff;text-align:center}
+.when p{font:400 clamp(27px,7.4vw,42px)/1.35 "Libre Caslon Display",Georgia,serif}
+.when .day{font-size:clamp(56px,16.5vw,120px);line-height:1.1;margin:8px 0 12px}
+
+footer{background:linear-gradient(#072a20,#12513b);color:#fff;text-align:center;padding-bottom:0;overflow:hidden}
+footer .big{max-width:14em;margin:0 auto}
+footer .script{font-size:clamp(68px,21vw,136px);margin-top:38px;color:#ffdfe0}
+footer .from{font-size:clamp(38px,10vw,54px);margin-top:14px;color:#fff}
+
+@media(min-width:760px){
+ .love .in{gap:96px}
+ .pair{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:60px}
+ .pair .big{text-align:left}
+ .pair:nth-child(2) .card{order:2}
+ .chef .in{grid-template-columns:repeat(2,minmax(0,1fr));text-align:left}
+ .chef p{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.puff{opacity:.5}}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="cane" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0H26V26H0Z" fill="#fff"/><path d="M0 0H26V11H0Z" fill="#cf2233"/><path d="M0 17H26V20H0Z" fill="#e8707c"/></pattern>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3db"/><stop offset="1" stop-color="#a9cabd"/></linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6faf8"/></linearGradient>
+    <symbol id="tree" viewBox="0 0 100 160" overflow="visible">
+      <path d="M44 132H56V158H44Z" fill="#4c2a1c"/>
+      <path d="M50 58C62 92 78 118 98 136Q50 150 2 136C22 118 38 92 50 58Z" fill="#0f4a35"/><path d="M50 58C62 92 78 118 98 136Q76 143 54 144Q62 100 50 58Z" fill="#0a3627"/>
+      <path d="M50 28C60 58 72 80 88 96Q50 110 12 96C28 80 40 58 50 28Z" fill="#17604a"/><path d="M50 28C60 58 72 80 88 96Q70 103 54 103Q60 66 50 28Z" fill="#0f4a35"/>
+      <path d="M50 2C56 26 66 46 78 58Q50 70 22 58C34 46 44 26 50 2Z" fill="#1d7257"/><path d="M50 2C56 26 66 46 78 58Q66 63 54 64Q58 34 50 2Z" fill="#135540"/>
+      <path d="M50 2C53 14 57 24 62 34Q56 30 51 36Q46 30 38 34C43 24 47 14 50 2ZM12 96Q17 91 21 86Q28 96 36 90Q32 101 22 99ZM2 136Q9 130 15 123Q24 134 36 127Q28 141 14 139Z" fill="#fff"/>
+    </symbol>
+    <symbol id="house" viewBox="0 0 170 150" overflow="visible">
+      <path d="M116 12H136V56H116Z" fill="#6e1523"/><path d="M112 6H140V16H112Z" fill="#fff"/>
+      <path d="M22 72H148V150H22Z" fill="#b3172e"/><path d="M104 72H148V150H104Z" fill="#8a1023"/>
+      <path d="M85 14L164 80H6Z" fill="#6e1523"/>
+      <path d="M85 8Q91 8 97 14L168 76Q172 86 160 84Q150 76 142 82Q132 74 124 80Q112 70 104 78Q94 70 85 76Q74 68 64 78Q54 70 44 80Q36 74 28 82Q20 76 10 84Q-2 86 2 76L73 14Q79 8 85 8Z" fill="#fff"/>
+      <path d="M72 104Q72 92 85 92T98 104V150H72Z" fill="#0c3a2b"/><circle cx="93" cy="124" r="2.4" fill="#ffe2a6"/>
+      <circle cx="85" cy="108" r="8" fill="none" stroke="#2f8a63" stroke-width="4.5"/><path d="M81 114l4 3l4-3v6l-4-2l-4 2Z" fill="#fff"/>
+      <g class="glow"><path d="M34 98H60V124H34ZM110 98H136V124H110Z" fill="#ffd98a"/></g>
+      <path d="M47 98V124M34 111H60M123 98V124M110 111H136" stroke="#fff" stroke-width="3"/><path d="M30 124H64V130H30ZM106 124H140V130H106Z" fill="#fff"/>
+    </symbol>
+    <symbol id="stick" viewBox="0 0 70 170" overflow="visible">
+      <path d="M50 172V44A19 19 0 0 0 12 44V54" fill="none" stroke="url(#cane)" stroke-width="17" stroke-linecap="round"/>
+      <path d="M46 168V44A15 15 0 0 0 17 40" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header>
+  <svg class="garland" viewBox="0 0 800 130" aria-hidden="true"><g id="gar"></g></svg>
+  <div class="in">
+    <div class="heart">
+      <svg viewBox="0 0 300 262" role="img" aria-label="Two candy canes making a heart, tied with a red bow">
+        <g fill="none" stroke-linecap="round">
+          <g class="cl"><path d="M158 246C112 196 46 156 46 96A49 49 0 0 1 144 92V104" stroke="url(#cane)" stroke-width="25"/><path d="M146 226C100 184 40 146 40 96A55 55 0 0 1 66 48" stroke="#fff" stroke-opacity=".6" stroke-width="4"/></g>
+          <g class="cr"><path d="M142 246C188 196 254 156 254 96A49 49 0 0 0 156 92V104" stroke="url(#cane)" stroke-width="25"/><path d="M168 214C206 178 246 142 247 96A43 43 0 0 0 220 54" stroke="#fff" stroke-opacity=".6" stroke-width="4"/></g>
+        </g>
+        <g class="bow">
+          <path d="M150 226L118 268L134 264L140 276L154 232Z" fill="#8a1023"/><path d="M150 226L182 268L166 264L160 276L146 232Z" fill="#a3142a"/>
+          <path d="M150 226C126 194 86 196 90 224C93 246 126 242 150 226Z" fill="#cf2233"/><path d="M150 226C174 194 214 196 210 224C207 246 174 242 150 226Z" fill="#b3172e"/>
+          <path d="M144 224C128 210 106 210 107 223C109 234 128 232 144 224ZM156 224C172 210 194 210 193 223C191 234 172 232 156 224Z" fill="#7c0e20"/>
+          <rect x="138" y="213" width="24" height="24" rx="8" fill="#e0374a"/>
+        </g>
+      </svg>
+    </div>
+    <h1>“I am head over heels in love, when someone puts in effort. Shah Jahan put in all that effort to cut off all those hands, just for me. Wow.”</h1>
+    <p class="by">– Mumtaz</p>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 800 270">
+      <path d="M0 150Q140 84 300 134T560 118T800 146V270H0Z" fill="url(#hill)"/>
+      <use href="#tree" x="196" y="52" width="62" height="99"/><use href="#tree" x="540" y="34" width="66" height="106"/><use href="#tree" x="640" y="54" width="56" height="90"/><use href="#tree" x="70" y="56" width="52" height="84"/>
+      <g fill="#fff"><circle class="puff" cx="448" cy="62" r="9"/><circle class="puff" cx="448" cy="62" r="9" style="animation-delay:-1.7s"/><circle class="puff" cx="448" cy="62" r="9" style="animation-delay:-3.4s"/></g>
+      <use href="#house" x="322" y="66" width="170" height="150"/>
+      <path d="M0 214Q180 158 390 204T800 192V271H0Z" fill="url(#hill2)"/>
+      <use href="#tree" x="236" y="66" width="98" height="157"/><use href="#tree" x="500" y="84" width="84" height="134"/><use href="#tree" x="120" y="76" width="82" height="131"/><use href="#tree" x="660" y="74" width="90" height="144"/>
+      <path d="M0 236Q240 196 460 226T800 214V271H0Z" fill="#f6faf8"/>
+    </svg>
+  </div>
+</header>
+
+<section class="gift">
+  <div class="in">
+    <svg class="toon" id="toon" viewBox="0 0 400 390" role="img" aria-label="A cartoon loop: an emperor in an apron chops off a builder’s hands, the hands hop onto a plate, get cooked in a pot, and are served making a heart">
+      <defs>
+        <g id="hand"><g stroke-linecap="round" fill="none"><path d="M-9 -18V-34M-3 -20V-40M4 -20V-39M10 -18V-33M-11 -8L-21 -18" stroke="#7a4526" stroke-width="10"/><rect x="-14" y="-24" width="28" height="26" rx="9" fill="#7a4526" stroke="none"/><path d="M-9 -18V-34M-3 -20V-40M4 -20V-39M10 -18V-33M-11 -8L-21 -18" stroke="#c4875a" stroke-width="6.4"/><rect x="-12" y="-22" width="24" height="22" rx="7" fill="#c4875a" stroke="none"/></g><rect x="-13" y="-4" width="26" height="9" rx="3" fill="#fff"/><path d="M-13 1H13" stroke="#cf2233" stroke-width="2.4"/></g>
+        <g id="king">
+          <path d="M-44 150V34Q-44 2 -14 -4H14Q44 2 44 34V150Z" fill="#17604a"/><path d="M14 -4Q44 2 44 34V150H22Q34 60 14 -4Z" fill="#0f4a35"/>
+          <path d="M-24 34H24L30 150H-30Z" fill="#fff"/><path d="M-24 36L-18 -2M24 36L18 -2" stroke="#fff" stroke-width="6"/>
+          <path d="M0 84C-14 74 -17 68 -17 62A8 8 0 0 1 0 59A8 8 0 0 1 17 62C17 68 14 74 0 84Z" fill="#cf2233"/>
+          <path d="M-10 -14H10V4Q0 10 -10 4Z" fill="#b0713f"/><ellipse cx="0" cy="-38" rx="26" ry="28" fill="#d29a69"/>
+          <path d="M-26 -36Q-26 -4 0 -2T26 -36Q20 -22 10 -22Q0 -28 -10 -22Q-20 -22 -26 -36Z" fill="#2b1a14"/><path d="M-6 -15Q0 -11 6 -15" stroke="#f3c9c9" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="-10" cy="-38" r="3" fill="#2b1a14"/><circle cx="10" cy="-38" r="3" fill="#2b1a14"/><path d="M-16 -46L-6 -43M16 -46L6 -43" stroke="#2b1a14" stroke-width="3" stroke-linecap="round"/>
+          <path d="M-30 -48Q-34 -84 0 -84T30 -48Q0 -62 -30 -48Z" fill="#fff"/><path d="M-30 -50Q-6 -78 18 -80M-22 -54Q8 -70 28 -66" stroke="#d6e2dc" stroke-width="3" fill="none"/>
+          <path d="M2 -82Q-6 -108 14 -114Q20 -100 8 -80Z" fill="#f3b8c0"/><circle cx="2" cy="-68" r="6.5" fill="#cf2233"/><circle cx="0" cy="-70" r="2" fill="#fff"/>
+        </g>
+        <g id="arch"><path d="M0 290V120Q0 90 40 70Q62 58 70 34Q78 58 100 70Q140 90 140 120V290Z" fill="#8a1023"/><path d="M14 290V126Q14 102 48 84Q64 74 70 58Q76 74 92 84Q126 102 126 126V290Z" fill="#0c3a2b"/><g fill="#fff"><circle cx="40" cy="140" r="2.4"/><circle cx="96" cy="118" r="2"/><circle cx="70" cy="170" r="2.6"/><circle cx="108" cy="200" r="2"/><circle cx="34" cy="216" r="2"/><circle cx="66" cy="110" r="1.8"/></g></g>
+        <g id="heartlet"><path d="M0 9C-9 2 -12 -2 -12 -6A6 6 0 0 1 0 -8A6 6 0 0 1 12 -6C12 -2 9 2 0 9Z" fill="#ff8c9a"/></g>
+      </defs>
+
+      <g id="shake">
+      <g class="world">
+        <path d="M-20 -20H1220V300H-20Z" fill="#b3172e"/>
+        <use href="#arch" x="-60"/><use href="#arch" x="130"/><use href="#arch" x="320"/><use href="#arch" x="510"/><use href="#arch" x="700"/><use href="#arch" x="890"/><use href="#arch" x="1080"/>
+        <path d="M-20 288H1220V410H-20Z" fill="#f4ebe6"/><path d="M-20 288H1220V296H-20Z" fill="#dccbc3"/>
+        <path id="swag" fill="none" stroke="#17604a" stroke-width="9"/><g id="swagb"></g>
+
+        <!-- 1: the chop -->
+        <g id="builder">
+          <path d="M188 300V182Q190 156 214 152H246Q270 156 272 182V300Z" fill="#e7a9b1"/><path d="M246 152Q270 156 272 182V300H252Q262 210 246 152Z" fill="#cf8791"/>
+          <path d="M221 134H239V156Q230 162 221 156Z" fill="#a4683c"/><ellipse cx="230" cy="112" rx="25" ry="27" fill="#c4875a"/>
+          <path d="M204 104Q204 78 230 78T256 104Q230 94 204 104Z" fill="#fff"/>
+          <g id="calmface"><circle cx="221" cy="112" r="3" fill="#2b1a14"/><circle cx="239" cy="112" r="3" fill="#2b1a14"/><path d="M222 127Q230 123 238 127" stroke="#2b1a14" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M215 104L225 101M245 104L235 101" stroke="#2b1a14" stroke-width="2.6" stroke-linecap="round"/></g>
+          <g id="wowface"><circle cx="220" cy="110" r="7.5" fill="#fff"/><circle cx="240" cy="110" r="7.5" fill="#fff"/><circle cx="220" cy="111" r="3" fill="#2b1a14"/><circle cx="240" cy="111" r="3" fill="#2b1a14"/><ellipse cx="230" cy="128" rx="6" ry="7.5" fill="#5a1520"/></g>
+        </g>
+        <path d="M138 226H322L342 276H118Z" fill="#dca068"/><path d="M118 276H342V340H118Z" fill="#a9693a"/><path d="M136 290H320M150 310H300M140 326H326" stroke="#8a5029" stroke-width="3" stroke-linecap="round"/>
+        <g id="armL"><path d="M0 0V58" stroke="#e7a9b1" stroke-width="23" stroke-linecap="round"/><path d="M0 56V68" stroke="#c4875a" stroke-width="15"/><g class="wbow"><path d="M0 68C-12 56 -19 62 -17 70S-8 80 0 68C12 56 19 62 17 70S8 80 0 68Z" fill="#cf2233"/><circle cx="0" cy="69" r="4" fill="#ff8c9a"/></g></g>
+        <g id="armR"><path d="M0 0V58" stroke="#cf8791" stroke-width="23" stroke-linecap="round"/><path d="M0 56V68" stroke="#c4875a" stroke-width="15"/><g class="wbow"><path d="M0 68C-12 56 -19 62 -17 70S-8 80 0 68C12 56 19 62 17 70S8 80 0 68Z" fill="#cf2233"/><circle cx="0" cy="69" r="4" fill="#ff8c9a"/></g></g>
+        <use href="#king" x="66" y="176"/>
+
+        <!-- 2: the pot -->
+        <use href="#king" x="710" y="150"/>
+        <path d="M480 312H720V400H480Z" fill="#33454c"/><path d="M480 312H720V324H480Z" fill="#53666e"/><circle cx="520" cy="352" r="9" fill="#dfe9e5"/><circle cx="556" cy="352" r="9" fill="#dfe9e5"/><circle cx="680" cy="352" r="9" fill="#dfe9e5"/>
+        <g id="flames"><path d="M556 312Q546 298 558 286Q560 298 568 290Q576 302 570 312ZM592 312Q582 296 596 282Q598 296 606 288Q614 302 608 312ZM630 312Q620 298 632 286Q634 298 642 290Q650 302 644 312Z" fill="#f08a2c"/></g>
+        <ellipse cx="600" cy="214" rx="82" ry="17" fill="#5d0b1a"/><ellipse cx="600" cy="217" rx="73" ry="12" fill="#f0a53a"/>
+
+        <!-- 3: the table -->
+        <use href="#king" x="884" y="172"/>
+        <g id="lady">
+          <path d="M1072 310V210Q1074 172 1112 168Q1150 172 1152 210V310Z" fill="#cf2233"/><path d="M1078 310Q1066 90 1112 88T1146 310Q1134 230 1134 150Q1112 180 1090 150Q1090 230 1078 310Z" fill="#f3b8c0"/>
+          <ellipse cx="1112" cy="132" rx="22" ry="25" fill="#d29a69"/><path d="M1090 128Q1090 104 1112 104T1134 128Q1124 112 1112 111Q1100 112 1090 128Z" fill="#2b1a14"/>
+          <circle cx="1112" cy="113" r="4" fill="#ffe7b0"/><path d="M1105 143Q1112 151 1119 143" stroke="#8a1023" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <g id="lash"><path d="M1098 132q5-5 9 0M1117 132q5-5 9 0" stroke="#2b1a14" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+          <g id="heyes"><path d="M1102 139C1095 134 1093 131 1093 128A4.6 4.6 0 0 1 1102 126A4.6 4.6 0 0 1 1111 128C1111 131 1109 134 1102 139ZM1122 139C1115 134 1113 131 1113 128A4.6 4.6 0 0 1 1122 126A4.6 4.6 0 0 1 1131 128C1131 131 1129 134 1122 139Z" fill="#cf2233"/></g>
+        </g>
+        <path d="M826 296H1174L1190 330H810Z" fill="#fff"/><path d="M810 330H1190V400H810Z" fill="#e4ece8"/><path d="M810 330H1190V338H810Z" fill="#cf2233"/>
+        <ellipse cx="1000" cy="312" rx="88" ry="15" fill="#c9d6d0"/><ellipse cx="1000" cy="308" rx="88" ry="15" fill="#fff"/>
+        <g id="meal">
+          <path d="M938 304Q940 272 1000 268T1062 304Q1000 322 938 304Z" fill="#e58a2c"/><path d="M946 300q24-26 52-10t54 8M956 306q28-20 48-6t42-2M964 286q26-14 60 2" stroke="#ffd98a" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <g id="hh"><path d="M0 26C-34 0 -42 -14 -42 -28A21 21 0 0 1 0 -36A21 21 0 0 1 42 -28C42 -14 34 0 0 26Z" fill="#cf2233"/><path d="M14 -46A21 21 0 0 1 42 -28C42 -14 34 0 0 26Q34 -12 14 -46Z" fill="#a3142a"/><path d="M-31 -24Q-32 -38 -20 -40" stroke="#ff8c9a" stroke-width="5" fill="none" stroke-linecap="round"/><use href="#hand" transform="translate(-40 34) rotate(14) scale(-1.12 1.12)"/><use href="#hand" transform="translate(40 34) rotate(-14) scale(1.12)"/></g>
+          <path d="M942 304q14-14 28-4t28 2t30-2t30 4Q1000 322 942 304Z" fill="#e58a2c"/><path d="M954 306q22-10 44 0t46-1" stroke="#ffd98a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M972 298l12-5M1024 300l12-6" stroke="#2f8a63" stroke-width="5" stroke-linecap="round"/>
+        </g>
+        <g id="cloche"><path d="M920 306Q920 214 1000 214T1080 306Z" fill="#dfe9e5"/><path d="M1034 224Q1080 246 1080 306H1050Q1062 256 1034 224Z" fill="#b4c5bd"/><path d="M940 284Q944 246 972 234" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="1000" cy="207" r="9" fill="#cf2233"/><path d="M912 302H1088V311H912Z" fill="#a9bab3"/></g>
+      </g>
+
+      <g id="plate"><ellipse cx="0" cy="5" rx="72" ry="14" fill="#a9bab3"/><ellipse cx="0" cy="0" rx="72" ry="14" fill="#fff"/><ellipse cx="0" cy="0" rx="50" ry="8" fill="#e4ece8"/></g>
+      <use href="#hand" id="h1"/><use href="#hand" id="h2"/>
+
+      <g class="world">
+        <g id="knife"><path d="M0 0H52" stroke="#17604a" stroke-width="24" stroke-linecap="round"/><path d="M62 0H84" stroke="#5a2f18" stroke-width="12" stroke-linecap="round"/><circle cx="60" cy="0" r="11" fill="#d29a69"/><path d="M82 -14H196Q202 -14 202 -6V40H94Q82 40 82 28Z" fill="#dfe9e5"/><path d="M84 32H202V40H94Q86 40 84 32Z" fill="#fff"/><circle cx="188" cy="-1" r="5" fill="#7c8a84"/></g>
+        <path d="M518 214V286Q518 312 546 312H654Q682 312 682 286V214Q600 246 518 214Z" fill="#cf2233"/><path d="M652 227Q670 222 682 214V286Q682 312 654 312H632Q660 286 652 227Z" fill="#9c1226"/><path d="M534 236V276" stroke="#ff8c9a" stroke-width="7" stroke-linecap="round"/><path d="M518 236H500V258H518M682 236H700V258H682" fill="none" stroke="#5d0b1a" stroke-width="9" stroke-linejoin="round"/>
+        <path d="M518 214Q600 246 682 214" fill="none" stroke="#8a1023" stroke-width="8" stroke-linecap="round"/>
+        <g id="spoon"><path d="M0 0L-34 72" stroke="#8a5029" stroke-width="9" stroke-linecap="round"/><path d="M52 6L4 4" stroke="#17604a" stroke-width="23" stroke-linecap="round"/><circle cx="0" cy="4" r="11" fill="#d29a69"/></g>
+        <g id="bub"></g>
+        <g id="love"></g>
+      </g>
+      <g id="chop"><path d="M0 -44L15 -24L40 -34L36 -10L62 0L36 11L42 34L15 25L0 46L-15 25L-42 34L-36 11L-62 0L-36 -10L-40 -34L-15 -24Z" fill="#fff"/><text x="0" y="8" text-anchor="middle" font-family="Libre Caslon Display,Georgia,serif" font-size="25" fill="#a3142a">Chop!</text></g>
+      </g>
+      <path id="fade" d="M0 0H400V390H0Z" fill="#8a1023"/>
+    </svg>
+    <p class="big">For this year’s Christmas gift, I want to learn how to make an incredible dish for you and then make it for you (without any help).</p>
+  </div>
+</section>
+
+<div class="stripe"></div>
+<section class="count">
+  <div id="hearts" aria-hidden="true"></div>
+  <p class="big in">I want to win you over in so many ways that you lose count.</p>
+</section>
+<div class="stripe"></div>
+
+<section class="love">
+  <div class="in">
+    <div class="pair">
+      <div class="card"><img src="kukupaka.jpg" width="1200" height="1600" alt="Alizah’s brother and mom at the kitchen table behind a dish of kuku paka"></div>
+      <p class="big">I want you to feel the love you feel when kuku paka is nice and warm.</p>
+    </div>
+    <div class="pair">
+      <div class="card"><img src="family.jpg" width="1600" height="1200" alt="The whole family around a dining table, smiling up at the camera"></div>
+      <p class="big">I want you to feel the love I feel when coconut rice is there for everyone.</p>
+    </div>
+  </div>
+</section>
+
+<div class="stripe"></div>
+<section class="menu">
+  <div class="in">
+    <svg class="holly" viewBox="0 0 84 50" aria-hidden="true"><path d="M40 28Q34 12 22 14Q20 6 10 10Q8 18 0 20Q6 28 4 36Q14 34 18 40Q30 42 40 28Z" fill="#17604a"/><path d="M44 28Q50 12 62 14Q64 6 74 10Q76 18 84 20Q78 28 80 36Q70 34 66 40Q54 42 44 28Z" fill="#0f4a35"/><path d="M38 28L8 22M46 28L76 22" stroke="#7fc0a4" stroke-width="1.6"/><circle cx="36" cy="32" r="8" fill="#cf2233"/><circle cx="50" cy="31" r="8" fill="#a3142a"/><circle cx="43" cy="42" r="8" fill="#e0374a"/><path d="M33 29l2-2M40 39l2-2M47 28l2-2" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <h2>So we’re going to a class where we give Tong Dee Thai a run for its money.</h2>
+    <div class="frame">
+      <ul>
+        <li><s>Summer</s> Crab spring rolls</li>
+        <li>Chicken pad Thai</li>
+        <li>Vegetable stir fry</li>
+        <li>Coconut crème caramel</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<div class="stripe"></div>
+
+<section class="chef">
+  <div class="in">
+    <div class="bauble"><img src="chef.jpg" width="800" height="800" alt="Chef Stefanie smiling in a white chef’s jacket and black glasses"></div>
+    <div>
+      <h2>Chef Stefanie</h2>
+      <p style="margin-top:14px">I even picked a chef who looks like she enjoys eating.</p>
+    </div>
+  </div>
+</section>
+
+<div class="stripe"></div>
+<section class="when">
+  <div class="in">
+    <p>Thursday</p>
+    <p class="day">January 21st</p>
+    <p>4 pm, at the chef’s place</p>
+  </div>
+</section>
+<div class="stripe"></div>
+
+<footer>
+  <div class="in">
+    <p class="big">Merry Christmas for the third year, and for many, many years to come.</p>
+    <p class="script">I love you</p>
+    <p class="script from">Aqil</p>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 800 250">
+      <path d="M0 140Q180 84 380 128T800 112V250H0Z" fill="url(#hill)"/>
+      <use href="#tree" x="96" y="20" width="76" height="122"/><use href="#tree" x="236" y="36" width="60" height="96"/><use href="#tree" x="486" y="28" width="66" height="106"/><use href="#tree" x="640" y="10" width="78" height="125"/>
+      <use href="#stick" x="326" y="66" width="56" height="136"/>
+      <g transform="translate(800 0) scale(-1 1)"><use href="#stick" x="326" y="66" width="56" height="136"/></g>
+      <path d="M0 200Q200 148 400 188T800 176V251H0Z" fill="url(#hill2)"/>
+      <use href="#tree" x="196" y="44" width="96" height="154"/><use href="#tree" x="522" y="48" width="96" height="154"/>
+      <path d="M0 222Q220 184 440 210T800 204V251H0Z" fill="#fff"/>
+    </svg>
+  </div>
+</footer>
+
+<script>
+{
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  // Garland with lights, baubles and little candy canes
+  const wire = x => 26 + 34 * Math.sin(Math.PI * ((x % 200) / 200));
+  let d = 'M-10 26', needles = '', lights = '', hung = '';
+  for (let x = 0; x <= 800; x += 10) d += `L${x} ${wire(x).toFixed(1)}`;
+  for (let x = 0; x <= 800; x += 4) {
+    const y = wire(x), a = (x * 37 % 70 - 35) * Math.PI / 180;
+    needles += `M${x} ${y.toFixed(1)}l${(17 * Math.sin(a)).toFixed(1)} ${(17 * Math.cos(a)).toFixed(1)}M${x} ${y.toFixed(1)}l${(12 * Math.sin(a)).toFixed(1)} ${(-12 * Math.cos(a)).toFixed(1)}`;
+  }
+  for (let i = 0; i < 27; i++) {
+    const x = 10 + i * 30;
+    lights += `<circle class="glow" style="animation-delay:${-(i * 0.47 % 1.9).toFixed(2)}s" cx="${x}" cy="${(wire(x) + (i % 2 ? 6 : -2)).toFixed(1)}" r="3.6" fill="#ffe7b0"/>`;
+  }
+  for (let i = 0; i < 4; i++) for (const [o, cane] of [[52, 0], [100, 1], [148, 0]]) {
+    const x = i * 200 + o, y = wire(x) + 6, delay = `animation-delay:${-(x % 7) * 0.5}s`;
+    hung += cane
+      ? `<g class="hang" style="${delay}"><use href="#stick" x="${x - 13}" y="${y - 4}" width="22" height="54"/></g>`
+      : `<g class="hang" style="${delay}"><path d="M${x} ${y}V${y + 16}" stroke="#fff" stroke-width="1.6"/><circle cx="${x}" cy="${y + 27}" r="12" fill="#cf2233"/><path d="M${x + 4} ${y + 16}A12 12 0 0 1 ${x + 1} ${y + 39}Q${x + 9} ${y + 28} ${x + 4} ${y + 16}Z" fill="#8a1023"/><path d="M${x - 6} ${y + 26}q1-5 5-6" stroke="#fff" stroke-opacity=".8" stroke-width="2.4" fill="none" stroke-linecap="round"/><rect x="${x - 4}" y="${y + 12}" width="8" height="5" fill="#dfe9e5"/></g>`;
+  }
+  document.getElementById('gar').innerHTML = hung + `<path d="${d}" fill="none" stroke="#0f4a35" stroke-width="13"/><path d="${needles}" stroke="#2f8a63" stroke-width="2.4" stroke-linecap="round"/>` + lights;
+
+  // A field of hearts, too many to count
+  let hearts = '';
+  for (let r = 0; r < 9; r++) for (let c = 0; c < 8; c++) {
+    const k = r * 8 + c, j = (n) => (Math.sin(k * 91.7 + n * 13.3) * 43758.5 % 1 + 1) % 1;
+    const size = 16 + j(1) * 24, edge = r === 0 || r === 8;
+    hearts += `<svg viewBox="0 0 32 30" width="${size}" height="${size}" style="left:${c * 12.5 + j(2) * 8}%;top:${r * 11 + j(3) * 6}%;animation-delay:${(-j(4) * 4.8).toFixed(2)}s"><path d="M16 29C6 21 1 15 1 9A8 8 0 0 1 16 6A8 8 0 0 1 31 9C31 15 26 21 16 29Z" fill="${edge && j(5) > .45 ? '#ffdfe0' : '#bd2a40'}"/></svg>`;
+  }
+  document.getElementById('hearts').innerHTML = hearts;
+
+  // Snow: small soft flakes and a few slow crystals
+  const cv = document.getElementById('snow'), g = cv.getContext('2d');
+  let W = 0, H = 0, flakes = [], last = 0, raf = 0;
+  const make = any => {
+    const z = Math.random(), crystal = Math.random() < .16;
+    return {x: Math.random() * W, y: any ? Math.random() * H : -20, z, crystal, r: crystal ? 5 + z * 5 : 1 + z * 2.4, v: 18 + z * 42, s: Math.random() * 6.3, a: Math.random() * 6.3};
+  };
+  const paint = () => {
+    g.clearRect(0, 0, W, H);
+    for (const f of flakes) {
+      const x = f.x + Math.sin(f.s) * 16;
+      g.globalAlpha = .45 + f.z * .45;
+      if (!f.crystal) { g.beginPath(); g.arc(x, f.y, f.r, 0, 6.3); g.fill(); continue; }
+      g.save(); g.translate(x, f.y); g.rotate(f.a); g.beginPath();
+      for (let i = 0; i < 6; i++) {
+        g.moveTo(0, 0); g.lineTo(0, -f.r);
+        g.moveTo(-f.r * .28, -f.r * .88); g.lineTo(0, -f.r * .58); g.lineTo(f.r * .28, -f.r * .88);
+        g.rotate(Math.PI / 3);
+      }
+      g.stroke(); g.restore();
+    }
+  };
+  const size = () => {
+    const w = innerWidth, h = innerHeight, p = Math.min(devicePixelRatio || 1, 2), fresh = w !== W;
+    W = w; H = h; cv.width = W * p; cv.height = H * p;
+    g.setTransform(p, 0, 0, p, 0, 0); g.fillStyle = g.strokeStyle = '#fff'; g.lineWidth = 1.2; g.lineCap = 'round';
+    if (fresh) flakes = Array.from({length: Math.min(150, Math.round(W * H / 4600))}, () => make(true));
+    paint();
+  };
+  const step = t => {
+    const dt = Math.min(.05, (t - last) / 1000); last = t;
+    flakes.forEach((f, i) => { f.y += f.v * dt; f.s += dt * .8; f.a += dt * .5; if (f.y > H + 20) flakes[i] = make(false); });
+    paint(); raf = requestAnimationFrame(step);
+  };
+  const run = () => { cancelAnimationFrame(raf); if (!calm.matches && !document.hidden) { last = performance.now(); raf = requestAnimationFrame(step); } };
+  addEventListener('resize', size); document.addEventListener('visibilitychange', run); calm.addEventListener('change', run);
+  size(); run();
+
+  // The cartoon: one 12 second loop, drawn from a single clock
+  const toon = document.getElementById('toon'), $ = id => document.getElementById(id);
+  const seg = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+  const ease = u => u * u * (3 - 2 * u), mix = (a, b, u) => a + (b - a) * u;
+  const put = (el, x, y, rot = 0, sx = 1, sy = sx) => el.setAttribute('transform', `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${rot.toFixed(2)}) scale(${sx.toFixed(3)} ${sy.toFixed(3)})`);
+  const show = (el, o) => el.setAttribute('opacity', o);
+  const pop = u => u <= 0 ? 0 : u >= 1 ? 1 : 1 + 2.7 * (u - 1) ** 3 + 1.7 * (u - 1) ** 2;
+  const LOOP = 12, worlds = toon.querySelectorAll('.world'), bows = toon.querySelectorAll('.wbow');
+  let sw = 'M-20 6', balls = '';
+  for (let x = -20; x < 1220; x += 80) {
+    sw += `q40 34 80 0`;
+    balls += `<circle cx="${x + 40}" cy="29" r="7" fill="${(x / 80 | 0) % 2 ? '#fff' : '#ff8c9a'}"/><circle cx="${x + 80}" cy="9" r="4" fill="#ffe7b0"/>`;
+  }
+  $('swag').setAttribute('d', sw); $('swagb').innerHTML = balls;
+  $('bub').innerHTML = Array.from({length: 7}, () => '<circle r="7" fill="#ffd98a"/>').join('') + '<path fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" d="M560 190q-14-16 0-32t0-32"/><path fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" d="M600 184q-14-18 0-36t0-34"/><path fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" d="M640 190q-14-16 0-32t0-32"/>';
+  $('love').innerHTML = '<use href="#heartlet"/>'.repeat(6);
+  const bubs = [...$('bub').children], loves = [...$('love').children];
+
+  const hand = (el, i, t) => {
+    const side = i ? 1 : -1, wx = 230 + side * 27, d = i * .22;
+    // on the block, hop to the plate, ride along, jump in the pot
+    const a = seg(t, 1.6 + d, 2.25 + d), b = seg(t, 4.75 + d * 1.4, 5.35 + d * 1.4), P = plateAt(t);
+    const rx = P.x + side * 24, ry = P.y - 3 - Math.abs(Math.sin(t * 7 + i * 1.6)) * (a >= 1 && b <= 0 ? 7 : 0);
+    let x = mix(wx, rx, ease(a)), y = mix(230, ry, a) - Math.sin(a * Math.PI) * 120, rot = mix(180, 0, ease(a)) * side + (a >= 1 ? Math.sin(t * 7 + i) * 9 : 0);
+    if (b > 0) { x = mix(rx, 200 + side * 22, b); y = mix(ry, 268, b * b) - Math.sin(b * Math.PI) * 74; rot = side * 200 * b; }
+    let vis = b < 1 ? 1 : 0;
+    if (i && t > 6 && t < 7.05) { const w = Math.sin(seg(t, 6, 7.05) * Math.PI); vis = 1; x = 214; y = mix(268, 210, w); rot = Math.sin(t * 16) * 16; }
+    show(el, vis); put(el, x, y, rot, -side, 1);
+  };
+  const plateAt = t => {
+    const m = ease(seg(t, 3.3, 4.3)), off = ease(seg(t, 5.75, 6.3));
+    return {x: mix(mix(200, 92, m), -90, off), y: mix(352, 176, m), r: 24 * ease(seg(t, 4.4, 4.8)) * (1 - seg(t, 5.8, 6.2))};
+  };
+  const draw = t => {
+    const cam = 400 * ease(seg(t, 3.3, 4.3)) + 400 * ease(seg(t, 7.2, 8.2));
+    for (const w of worlds) w.setAttribute('transform', `translate(${-cam.toFixed(2)} 0)`);
+    const hit = seg(t, 1.42, 1.9), jolt = t > 1.42 && t < 1.9 ? (1 - hit) * 7 : 0;
+    $('shake').setAttribute('transform', `translate(0 ${(Math.sin(t * 70) * jolt).toFixed(2)})`);
+    const lift = mix(-24, -62, ease(seg(t, .25, .95))), swing = seg(t, 1.27, 1.42);
+    put($('knife'), 96, 190, t < 1.27 ? lift : mix(mix(-62, 2, swing * swing), -66, ease(seg(t, 2.3, 2.9))));
+    const cut = t >= 1.42, up = pop(seg(t, 1.5, 1.95));
+    show($('calmface'), cut ? 0 : 1); show($('wowface'), cut ? 1 : 0);
+    put($('armL'), 203, 172, cut ? 142 * up + Math.sin(t * 13) * 7 * up : 0); put($('armR'), 257, 172, cut ? -142 * up - Math.sin(t * 13) * 7 * up : 0);
+    for (const b of bows) show(b, seg(t, 1.6, 1.75));
+    const c = seg(t, 1.42, 1.65); put($('chop'), 330, 66, -9 + Math.sin(t * 20) * 2, pop(c) * (1 - seg(t, 2.5, 2.7))); show($('chop'), c > 0 && t < 2.7 ? 1 : 0);
+    const P = plateAt(t); put($('plate'), P.x, P.y, P.r); show($('plate'), t < 6.3 ? 1 : 0);
+    hand($('h1'), 0, t); hand($('h2'), 1, t);
+    $('flames').setAttribute('transform', `translate(0 312) scale(1 ${(1 + Math.sin(t * 17) * .16).toFixed(3)}) translate(0 -312)`);
+    put($('spoon'), 640 + Math.cos(t * 5) * 20, 156 + Math.sin(t * 5) * 5);
+    const boil = seg(t, 5.4, 5.9);
+    bubs.forEach((b, i) => {
+      if (i < 7) { const u = (t * 1.1 + i * .37) % 1; b.setAttribute('cx', 546 + i * 18); b.setAttribute('cy', 217 - u * 22); b.setAttribute('r', (2 + 6 * Math.sin(u * Math.PI)).toFixed(2)); show(b, boil * (u < .92 ? 1 : 0)); }
+      else { const u = Math.sin(t * 2.2 + i * 2); b.setAttribute('transform', `translate(0 ${(-8 * u).toFixed(2)})`); show(b, (boil * (.55 + .3 * u)).toFixed(3)); }
+    });
+    const open = ease(seg(t, 8.6, 9.15)), wow = seg(t, 8.9, 9.3);
+    $('cloche').setAttribute('transform', `translate(${(open * 40).toFixed(2)} ${(-open * 330).toFixed(2)}) rotate(${(open * 26).toFixed(2)} 1000 300)`);
+    const beat = 1 + Math.sin(t * 6) * .05; put($('hh'), 1000, mix(300, 244, pop(wow)), 0, beat); show($('hh'), wow > 0 ? 1 : 0);
+    show($('lash'), wow > .5 ? 0 : 1); show($('heyes'), wow > .5 ? 1 : 0);
+    loves.forEach((h, i) => { const u = (t * .55 + i / 6) % 1; put(h, 1000 + (i - 2.5) * 26 + Math.sin(t * 3 + i) * 7, 190 - u * 130, 0, .6 + u * .7); show(h, wow > .9 ? ((1 - u) * Math.min(1, seg(t, 9.2, 9.8))).toFixed(3) : 0); });
+    show($('fade'), Math.max(1 - seg(t, 0, .25), seg(t, 11.7, 12)));
+  };
+  let clock = 0, prev = 0, seen = false, tr = 0;
+  const tick = n => { clock = (clock + Math.min(.05, (n - prev) / 1000)) % LOOP; prev = n; draw(clock); tr = requestAnimationFrame(tick); };
+  const play = () => { cancelAnimationFrame(tr); if (calm.matches) draw(10.4); else if (seen && !document.hidden) { prev = performance.now(); tr = requestAnimationFrame(tick); } };
+  draw(.6); play();
+  const watch = new IntersectionObserver(e => { seen = e[e.length - 1].isIntersecting; play(); }, {threshold: .15}); watch.observe(toon);
+  document.addEventListener('visibilitychange', play); calm.addEventListener('change', play);
+  toon.drawAt = t => { cancelAnimationFrame(tr); draw(t); };
+}
+</script>
+</body>
+</html>
